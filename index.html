@@ -2,36 +2,101 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Андрей Степанюк</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%A6%85</text></svg>">
-<link rel="stylesheet" href="styles.css">
+<meta name="description" content="Студент-биолог, бёрдвотчер, фотограф-натуралист. Петропавловск, СКО.">
+<meta name="theme-color" content="#0F3D4C">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
-<div class="card">
-  <div class="avatar" id="avatar">
-    <img src="avatar.jpg" alt="Андрей">
+<header class="hero">
+  <div class="hero-media" id="hero-media">
+    <div class="hero-empty"><span>Место для фото птицы</span></div>
+  </div>
+  <div class="hero-shade"></div>
+
+  <div class="hero-content">
+    <img class="avatar" src="avatar.jpg" alt="Андрей Степанюк" width="128" height="128">
+    <h1>Андрей Степанюк</h1>
+    <p class="tagline">Студент-биолог, бёрдвотчер, фотограф-натуралист</p>
+    <p class="place">Петропавловск, СКО</p>
   </div>
 
-  <h1 class="name">Андрей</h1>
-  <p class="tagline">Студент-биолог, бёрдвотчер, фотограф-натуралист</p>
+  <a class="scroll-down" href="#photos" aria-label="К фотографиям">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </a>
+</header>
 
-  <div class="links">
-    <a class="link telegram" href="https://t.me/andreynotae" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" class="icon"><path d="M9.04 15.47l-.38 5.32c.54 0 .78-.23 1.06-.51l2.55-2.42 5.29 3.85c.97.53 1.66.25 1.92-.9l3.48-16.28h.01c.31-1.44-.52-2-1.46-1.65L1.5 9.82c-1.4.55-1.38 1.33-.24 1.68l5.7 1.77L20.4 5.4c.6-.4 1.15-.18.7.22"/></svg>
-      <span>Telegram</span>
-    </a>
+<main>
+  <section class="section" id="photos">
+    <h2 class="reveal">Фото</h2>
+    <div class="gallery" id="gallery"></div>
+    <noscript><p class="note">Для просмотра фотографий включите JavaScript.</p></noscript>
+  </section>
 
-    <a class="link instagram" href="https://www.instagram.com/a.reystepanyuk" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" class="icon"><path d="M12 2c2.72 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.21.6 1.76 1.15.5.5.9 1.1 1.15 1.76.25.64.42 1.37.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 0 1-1.15 1.76 4.9 4.9 0 0 1-1.76 1.15c-.64.25-1.37.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 0 1-1.76-1.15 4.9 4.9 0 0 1-1.15-1.76c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.21 1.15-1.76a4.9 4.9 0 0 1 1.76-1.15c.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.28 2 12 2zm0 1.8c-2.67 0-2.99.01-4.04.06-.87.04-1.34.18-1.65.3-.42.16-.71.35-1.02.66-.31.31-.5.6-.66 1.02-.12.31-.26.78-.3 1.65C4.28 8.53 4.27 8.85 4.27 12s.01 3.47.06 4.51c.04.87.18 1.34.3 1.65.16.42.35.71.66 1.02.31.31.6.5 1.02.66.31.12.78.26 1.65.3 1.05.05 1.37.06 4.04.06s2.99-.01 4.04-.06c.87-.04 1.34-.18 1.65-.3.42-.16.71-.35 1.02-.66.31-.31.5-.6.66-1.02.12-.31.26-.78.3-1.65.05-1.04.06-1.36.06-4.51s-.01-3.47-.06-4.51c-.04-.87-.18-1.34-.3-1.65a2.75 2.75 0 0 0-.66-1.02 2.75 2.75 0 0 0-1.02-.66c-.31-.12-.78-.26-1.65-.3C14.99 3.81 14.67 3.8 12 3.8zm0 3.06a5.14 5.14 0 1 1 0 10.28 5.14 5.14 0 0 1 0-10.28zm0 1.8a3.34 3.34 0 1 0 0 6.68 3.34 3.34 0 0 0 0-6.68zm5.34-1.98a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
-      <span>Instagram</span>
-    </a>
-  </div>
+  <section class="section" id="birds">
+    <div class="stats reveal">
+      <h2>Птицы СКО</h2>
+      <p class="big-number" id="my-species">112</p>
+      <p class="stats-caption">видов в моих наблюдениях</p>
+      <a class="button" href="birds.html">Открыть карту</a>
+    </div>
+  </section>
 
-  <footer class="footer">&copy; <span id="year"></span></footer>
-</div>
+  <section class="section" id="contacts">
+    <h2 class="reveal">Контакты</h2>
+    <div class="links reveal">
+      <a class="link telegram" href="https://t.me/andreynotae" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M9.04 15.47l-.38 5.32c.54 0 .78-.23 1.06-.51l2.55-2.42 5.29 3.85c.97.53 1.66.25 1.92-.9l3.48-16.28h.01c.31-1.44-.52-2-1.46-1.65L1.5 9.82c-1.4.55-1.38 1.33-.24 1.68l5.7 1.77L20.4 5.4c.6-.4 1.15-.18.7.22"/></svg>
+        <span>Telegram</span>
+      </a>
 
-<script src="script.js"></script>
+      <a class="link instagram" href="https://instagram.com/a.reystepanyuk" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 2c2.72 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.21.6 1.76 1.15.5.5.9 1.1 1.15 1.76.25.64.42 1.37.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 0 1-1.15 1.76 4.9 4.9 0 0 1-1.76 1.15c-.64.25-1.37.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 0 1-1.76-1.15 4.9 4.9 0 0 1-1.15-1.76c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.21 1.15-1.76a4.9 4.9 0 0 1 1.76-1.15c.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.28 2 12 2zm0 1.8c-2.67 0-2.99.01-4.04.06-.87.04-1.34.18-1.65.3-.42.16-.71.35-1.02.66-.31.31-.5.6-.66 1.02-.12.31-.26.78-.3 1.65C4.28 8.53 4.27 8.85 4.27 12s.01 3.47.06 4.51c.04.87.18 1.34.3 1.65.16.42.35.71.66 1.02.31.31.6.5 1.02.66.31.12.78.26 1.65.3 1.05.05 1.37.06 4.04.06s2.99-.01 4.04-.06c.87-.04 1.34-.18 1.65-.3.42-.16.71-.35 1.02-.66.31-.31.5-.6.66-1.02.12-.31.26-.78.3-1.65.05-1.04.06-1.36.06-4.51s-.01-3.47-.06-4.51c-.04-.87-.18-1.34-.3-1.65a2.75 2.75 0 0 0-.66-1.02 2.75 2.75 0 0 0-1.02-.66c-.31-.12-.78-.26-1.65-.3C14.99 3.81 14.67 3.8 12 3.8zm0 3.06a5.14 5.14 0 1 1 0 10.28 5.14 5.14 0 0 1 0-10.28zm0 1.8a3.34 3.34 0 1 0 0 6.68 3.34 3.34 0 0 0 0-6.68zm5.34-1.98a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
+        <span>Instagram</span>
+      </a>
+
+      <a class="link accent" href="https://birds.kz/members/174" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" class="icon outline" aria-hidden="true"><path d="M20.2 12.2a6 6 0 0 0-8.4-8.4L5 10.5V19h8.5zM16 8L2 22M17.5 15H9"/></svg>
+        <span>Birds.kz</span>
+      </a>
+
+      <a class="link accent" href="mailto:andreystepanyuk06@gmail.com">
+        <svg viewBox="0 0 24 24" class="icon outline" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>
+        <span>andreystepanyuk06@gmail.com</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">&copy; <span id="year"></span> Андрей Степанюк</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Просмотр фото">
+  <figure>
+    <div class="frame lightbox-frame" id="lightbox-frame"></div>
+    <figcaption>
+      <span class="ru" id="lightbox-ru"></span>
+      <span class="lat" id="lightbox-lat"></span>
+      <span class="counter" id="lightbox-counter"></span>
+    </figcaption>
+  </figure>
+  <button class="nav close" type="button" data-action="close" aria-label="Закрыть">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="nav prev" type="button" data-action="prev" aria-label="Предыдущее фото">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+  </button>
+  <button class="nav next" type="button" data-action="next" aria-label="Следующее фото">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+  </button>
+</dialog>
+
+<script src="photos.js?v=2"></script>
+<script src="birds-data.js?v=2"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

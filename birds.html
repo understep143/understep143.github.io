@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Андрей Степанюк</title>
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+<main class="section birds-page">
+  <a class="back" href="index.html#birds">&larr; На главную</a>
+
+  <h2>Мои наблюдения</h2>
+  <p class="birds-intro">Мои личные записи на Birds.kz. Это не полный список птиц области.</p>
+
+  <dl class="totals">
+    <div><dd id="total-observations"></dd><dt>наблюдений</dt></div>
+    <div><dd id="total-species"></dd><dt>видов</dt></div>
+    <div><dd id="total-places"></dd><dt>мест</dt></div>
+  </dl>
+
+  <div class="map" id="map">
+    <p class="note">Карта загружается.</p>
+  </div>
+  <p class="note">Чем крупнее круг, тем больше наблюдений. Данные на <span id="updated"></span>.</p>
+
+  <h2 class="species-title">Виды</h2>
+  <input class="search" id="search" type="search" placeholder="Найти вид" aria-label="Найти вид">
+  <ul class="species" id="species"></ul>
+  <p class="note" id="nothing" hidden>Ничего не найдено.</p>
+
+  <p class="birds-source">
+    <a class="button" id="profile" href="https://birds.kz/members/174" target="_blank" rel="noopener">Профиль на Birds.kz</a>
+  </p>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="birds-data.js?v=2"></script>
+<script src="birds.js?v=2"></script>
+</body>
+</html>
