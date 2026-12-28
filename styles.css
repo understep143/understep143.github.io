@@ -68,6 +68,8 @@ button:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  /* влияет только на узкие экраны: птица остается в кадре, слева от аватара */
+  object-position: 47% 50%;
 }
 
 .hero-empty {
