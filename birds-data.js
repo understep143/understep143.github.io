@@ -1,8 +1,8 @@
 // Создано скриптом tools/update_birds.py
 window.BIRDS = {
  "profile": "https://birds.kz/members/174",
- "updated": "27.12.2026",
- "observations": 114,
+ "updated": "30.12.2026",
+ "observations": 122,
  "species": [
   {
    "ru": "Большая синица",
@@ -17,6 +17,13 @@ window.BIRDS = {
    "first": "3 янв 2026",
    "n": 1,
    "url": "https://birds.kz/members/174?species=509#tabs"
+  },
+  {
+   "ru": "Сизый голубь",
+   "lat": "Columba livia",
+   "first": "4 янв 2026",
+   "n": 1,
+   "url": "https://birds.kz/members/174?species=303#tabs"
   },
   {
    "ru": "Домовый воробей",
@@ -169,7 +176,7 @@ window.BIRDS = {
    "ru": "Ястреб-перепелятник",
    "lat": "Accipiter nisus",
    "first": "5 апр 2026",
-   "n": 1,
+   "n": 2,
    "url": "https://birds.kz/members/174?species=158#tabs"
   },
   {
@@ -353,6 +360,13 @@ window.BIRDS = {
    "first": "2 мая 2026",
    "n": 1,
    "url": "https://birds.kz/members/174?species=240#tabs"
+  },
+  {
+   "ru": "Вяхирь",
+   "lat": "Columba palumbus",
+   "first": "2 мая 2026",
+   "n": 1,
+   "url": "https://birds.kz/members/174?species=300#tabs"
   },
   {
    "ru": "Лесной конек",
@@ -642,11 +656,32 @@ window.BIRDS = {
    "url": "https://birds.kz/members/174?species=90#tabs"
   },
   {
+   "ru": "Белокрылая крачка",
+   "lat": "Chlidonias leucopterus",
+   "first": "20 июн 2026",
+   "n": 1,
+   "url": "https://birds.kz/members/174?species=290#tabs"
+  },
+  {
    "ru": "Желтоголовая трясогузка",
    "lat": "Motacilla citreola",
    "first": "20 июн 2026",
    "n": 1,
    "url": "https://birds.kz/members/174?species=367#tabs"
+  },
+  {
+   "ru": "Камышевка-барсучок",
+   "lat": "Acrocephalus schoenobaenus",
+   "first": "20 июн 2026",
+   "n": 1,
+   "url": "https://birds.kz/members/174?species=398#tabs"
+  },
+  {
+   "ru": "Северная бормотушка",
+   "lat": "Hippolais caligata",
+   "first": "20 июн 2026",
+   "n": 1,
+   "url": "https://birds.kz/members/174?species=407#tabs"
   },
   {
    "ru": "Варакушка",
@@ -696,6 +731,20 @@ window.BIRDS = {
    "first": "26 авг 2026",
    "n": 1,
    "url": "https://birds.kz/members/174?species=94#tabs"
+  },
+  {
+   "ru": "Обыкновенный чеглок",
+   "lat": "Falco subbuteo",
+   "first": "31 авг 2026",
+   "n": 1,
+   "url": "https://birds.kz/members/174?species=184#tabs"
+  },
+  {
+   "ru": "Серая куропатка",
+   "lat": "Perdix perdix",
+   "first": "31 авг 2026",
+   "n": 1,
+   "url": "https://birds.kz/members/174?species=198#tabs"
   },
   {
    "ru": "Золотистая щурка",
@@ -805,6 +854,13 @@ window.BIRDS = {
    "url": "https://birds.kz/members/174?cell=54791_69093_3#tabs"
   },
   {
+   "lat": 54.30387,
+   "lon": 68.3619,
+   "n": 4,
+   "name": "Соленое, Северо-Казахстанская область",
+   "url": "https://birds.kz/members/174?cell=54304_68362_3#tabs"
+  },
+  {
    "lat": 54.38426,
    "lon": 69.21704,
    "n": 4,
@@ -847,18 +903,18 @@ window.BIRDS = {
    "url": "https://birds.kz/members/174?cell=54304_68361_3#tabs"
   },
   {
-   "lat": 54.3037,
-   "lon": 68.36201,
-   "n": 3,
-   "name": "Соленое, Северо-Казахстанская область",
-   "url": "https://birds.kz/members/174?cell=54304_68362_3#tabs"
-  },
-  {
    "lat": 54.3066,
    "lon": 68.36501,
    "n": 3,
    "name": "Соленое, Северо-Казахстанская область",
    "url": "https://birds.kz/members/174?cell=54307_68365_3#tabs"
+  },
+  {
+   "lat": 54.38712,
+   "lon": 68.60919,
+   "n": 3,
+   "name": "село Чириковка",
+   "url": "https://birds.kz/members/174?cell=54387_68609_3#tabs"
   },
   {
    "lat": 54.39695,
@@ -1043,6 +1099,13 @@ window.BIRDS = {
    "url": "https://birds.kz/members/174?cell=54212_69984_3#tabs"
   },
   {
+   "lat": 54.29977,
+   "lon": 68.35595,
+   "n": 1,
+   "name": "Соленое, Северо-Казахстанская область",
+   "url": "https://birds.kz/members/174?cell=54300_68356_3#tabs"
+  },
+  {
    "lat": 54.30045,
    "lon": 68.35747,
    "n": 1,
@@ -1118,6 +1181,13 @@ window.BIRDS = {
    "n": 1,
    "name": "Бесколь, Северо-Казахстанская область",
    "url": "https://birds.kz/members/174?cell=54783_69084_3#tabs"
+  },
+  {
+   "lat": 54.78799,
+   "lon": 69.0818,
+   "n": 1,
+   "name": "Бесколь, Северо-Казахстанская область",
+   "url": "https://birds.kz/members/174?cell=54788_69082_3#tabs"
   },
   {
    "lat": 54.79153,
@@ -1251,6 +1321,20 @@ window.BIRDS = {
    "n": 1,
    "name": "Петропавловск, город и окрестности, Северо-Казахстанская область",
    "url": "https://birds.kz/members/174?cell=54967_69133_3#tabs"
+  },
+  {
+   "lat": 55.1373,
+   "lon": 69.22111,
+   "n": 1,
+   "name": "Лебяжье, Северо-Казахстанская область",
+   "url": "https://birds.kz/members/174?cell=55137_69221_3#tabs"
+  },
+  {
+   "lat": 55.14204,
+   "lon": 69.21988,
+   "n": 1,
+   "name": "Лебяжье, Северо-Казахстанская область",
+   "url": "https://birds.kz/members/174?cell=55142_69220_3#tabs"
   }
  ]
 };
