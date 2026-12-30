@@ -9,13 +9,18 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
+<noscript><style>.hero-media img { opacity: 1; }</style></noscript>
 </head>
 <body>
 
 <header class="hero">
-  <div class="hero-media" id="hero-media">
-    <div class="hero-empty"><span>Место для фото птицы</span></div>
+  <!-- Верхнее фото. Превью и копию для телефонов делает tools/prepare_photos.py -->
+  <div class="hero-media" style="--preview:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAgADADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAgYBAwQFAP/EACgQAAIBAwMCBQUAAAAAAAAAAAECAwAEERIhMQUTIkFhcZEGUaHR4f/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwBmC0QWi2HNBbzLOhZAQAcb10ZToqCtQt1E00kQJzGMsx49s0TSIpUMcauPWpox37iGEs2oLjxEeQqyPDLs4cjkih6hEtzYyFSGUofPYiuf06VrTKysexpympfEBk/P9pvWs4qj+pbUXASdZkGnwjRqOfPitFh1jp0MXaN6NWoka0Kn80nLOFKsRk5xn7UZuDIW1HOOM1naYaejxpA7s93FKHywKnJ55q6O5B1J3+2O4VXI3Ixsd+NxSYsoEYIXBHpXlnYohLMT7+tSVTuT2bc26T62KnTqAwc/B5rlHqLWbql0wTUxZGjOVO36OKXu6S5ySSON6rlmOUVjkYNKR//Z)">
+    <picture>
+      <source media="(max-aspect-ratio: 3/5)" srcset="photos/hero-phone.jpg">
+      <img src="photos/hero.jpg" alt="" fetchpriority="high" onload="this.classList.add('loaded')">
+    </picture>
   </div>
   <div class="hero-shade"></div>
 
@@ -95,8 +100,8 @@
   </button>
 </dialog>
 
-<script src="photos.js?v=2"></script>
+<script src="photos.js?v=3"></script>
 <script src="birds-data.js?v=2"></script>
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>

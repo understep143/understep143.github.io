@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var data = window.SITE_PHOTOS || { hero: {}, gallery: [] };
+  var data = window.SITE_PHOTOS || { gallery: [] };
   var photos = data.gallery;
 
   document.getElementById("year").textContent = new Date().getFullYear();
@@ -47,18 +47,6 @@
     frame.textContent = "";
     frame.appendChild(img);
     img.src = sources[0];
-  }
-
-  // Фото на первом экране
-  if (data.hero && data.hero.file) {
-    var heroImg = new Image();
-    heroImg.alt = "";
-    heroImg.addEventListener("load", function () {
-      var media = document.getElementById("hero-media");
-      media.textContent = "";
-      media.appendChild(heroImg);
-    });
-    heroImg.src = data.hero.file;
   }
 
   // Сетка

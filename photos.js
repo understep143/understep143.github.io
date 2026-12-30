@@ -10,8 +10,7 @@
   Как подготовить сжатые фото: см. tools/prepare_photos.py
 */
 window.SITE_PHOTOS = {
-  // Крупное фото на первом экране
-  hero: { file: "photos/hero.jpg" },
+  // Верхнее фото задано прямо в index.html
 
   // Сетка из 12 кадров
   gallery: [

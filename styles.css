@@ -61,27 +61,39 @@ button:focus-visible {
 }
 
 .hero-media {
+  overflow: hidden;
   background: radial-gradient(circle at 70% 20%, #1c6276, var(--bg) 45%, var(--bg-deep));
 }
 
+/* размытое превью видно, пока грузится само фото */
+.hero-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--preview) 47% 50% / cover;
+  filter: blur(14px);
+  transform: scale(1.08);
+}
+
+.hero-media picture {
+  display: block;
+  position: relative;
+  height: 100%;
+}
+
 .hero-media img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   /* влияет только на узкие экраны: птица остается в кадре, слева от аватара */
   object-position: 47% 50%;
+  opacity: 0;
+  transition: opacity 0.6s ease;
 }
 
-.hero-empty {
-  position: absolute;
-  inset: 16px 16px 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 2px dashed rgba(255, 255, 255, 0.2);
-  border-radius: var(--radius);
-  color: var(--text-muted);
-  font-size: 14px;
+.hero-media img.loaded {
+  opacity: 1;
 }
 
 .hero-shade {
