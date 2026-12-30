@@ -75,6 +75,14 @@ def main():
         "species": species,
         "places": places,
     }
+    # Если изменилась бы только дата, файл не трогаем
+    if OUTPUT.exists():
+        old = OUTPUT.read_text(encoding="utf-8")
+        old = json.loads(old[old.index("{"):old.rindex("}") + 1])
+        if {**old, "updated": data["updated"]} == data:
+            print("Новых наблюдений нет.")
+            return
+
     text = "// Создано скриптом tools/update_birds.py\n"
     text += "window.BIRDS = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n"
     OUTPUT.write_text(text, encoding="utf-8")

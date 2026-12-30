@@ -1,0 +1,44 @@
+# Раз в сутки берет наблюдения с Birds.kz и публикует их, если они изменились.
+name: Обновление наблюдений
+
+on:
+  schedule:
+    - cron: "17 1 * * *"  # 06:17 по Петропавловску (UTC+5)
+  workflow_dispatch:  # запуск вручную: вкладка Actions, кнопка Run workflow
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/update-birds.yml
+      - tools/update_birds.py
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-birds
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Получить наблюдения
+        run: python3 tools/update_birds.py
+        env:
+          TZ: Asia/Almaty
+
+      - name: Опубликовать, если данные изменились
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- birds-data.js; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Обновлены наблюдения" birds-data.js
+          git push
+          # коммит от GitHub Actions сам не запускает сборку сайта
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
